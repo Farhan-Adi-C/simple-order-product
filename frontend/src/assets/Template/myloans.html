@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Loans</title>
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-4">
+  <h3 class="mb-3">My Loans</h3>
+
+  <table class="table table-bordered">
+    <thead class="table-light">
+      <tr>
+        <th>Book</th>
+        <th>Borrowed At</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Laravel Untuk Pemula</td>
+        <td>2024-01-10</td>
+        <td><span class="badge bg-warning text-dark">Borrowed</span></td>
+      </tr>
+      <tr>
+        <td>Mengenal React</td>
+        <td>2023-12-01</td>
+        <td><span class="badge bg-success">Returned</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="alert alert-info mt-3 d-none">
+    You have not borrowed any books.
+  </div>
+</div>
+
+</body>
+</html>

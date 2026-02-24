@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Books</title>
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-4">
+  <h3 class="mb-3">Book List</h3>
+
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Stock</th>
+        <th width="120">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Laravel Untuk Pemula</td>
+        <td>Penulis Buku</td>
+        <td>12</td>
+        <td>
+          <button class="btn btn-sm btn-success">Borrow</button>
+        </td>
+      </tr>
+      <tr>
+        <td>Mengenal React</td>
+        <td>Pengarang Buku</td>
+        <td>21</td>
+        <td>
+          <button class="btn btn-sm btn-secondary" disabled>Out of Stock</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
